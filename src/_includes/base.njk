@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.url != "/" %}{{ title }} | {% endif %}4hz.dev</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="alternate" type="application/atom+xml" href="/posts.xml" title="4hz.dev">
+</head>
+<body>
+  <header>
+    <a href="/">
+      <svg width="32" height="24" viewBox="0 0 32 24" aria-hidden="true">
+        <path d="M1 12h5l4-9 6 18 5-15 4 6h6" fill="none" stroke="#2362da" stroke-width="2.5" stroke-linejoin="round"/>
+      </svg>
+      4hz.dev
+    </a>
+    <nav>
+      <a href="/posts/">記事一覧</a>
+      <a href="/posts.xml">Feed</a>
+    </nav>
+  </header>
+  <main>
+    {{ content | safe }}
+  </main>
+</body>
+</html>

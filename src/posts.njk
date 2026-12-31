@@ -1,0 +1,6 @@
+---
+layout: base.njk
+title: 記事一覧
+---
+{% set posts = collections.posts | reverse %}
+{% include "list.njk" %}

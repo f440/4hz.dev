@@ -1,0 +1,9 @@
+---
+layout: base.njk
+---
+<article>
+  <time>{{ page.date | ymd }}</time>
+  <h1>{{ title }}</h1>
+  {{ content | safe }}
+</article>
+<a href="/posts/">← 記事一覧へ</a>

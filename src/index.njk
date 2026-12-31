@@ -1,0 +1,7 @@
+---
+layout: base.njk
+title: 最新の記事
+---
+{% set posts = collections.posts | latest %}
+{% include "list.njk" %}
+<a href="/posts/">すべての記事を見る →</a>
