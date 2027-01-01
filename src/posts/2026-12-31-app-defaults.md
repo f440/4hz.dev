@@ -13,7 +13,7 @@ title: My App Defaults 2026
 - **Work Computer:** MacBook Pro
 - **Smartwatch:** Apple Watch Series 12
 - **Monitor:** 4AM 39.7インチ 5K2K
-- **Keyboard:** Corne v4
+- **Keyboard:** Corne V4 Chocolate
 
 iPhone AirからiPhone 18 Proに乗り換え。iPhone Airは薄くて良かったんだけど、望遠カメラが弱くて推し活向きじゃなかった。
 
@@ -87,24 +87,18 @@ AIコーディングエージェントはGUIだとCodex、ターミナルだとP
 - **Music:** YouTube Music
 - **Podcasts:** Overcast
 - **Video:** YouTube
-- **Comics:** 無料で1話読める系の漫画アプリ
 - **Camera:** iPhone標準 / シンプルカメラ
-- **Idol Event Calendar:** TimeTree → iCal → Google Calendar
 
 YouTube MusicはYouTube Premiumについてくるからという理由。
 
 PodcastはずっとOvercast。いくつかのPodcastアプリを試したんだけど、レコメンド疲れするので結局Overcastに戻る。
-
-漫画は無料で1話読める系のアプリを毎日巡回。
-
-最近のアイドルはTimeTreeでスケジュールを公開しているケースが多いんだけど、iCalに変換してGoogle Calendarで見ている。
 
 ## Daily Life
 
 - **Personal Finance:** Money Forward
 - **Shopping:** Amazon
 - **Maps:** Google Maps / Apple Maps
-- **Transit:** Yahoo!乗換案内
+- **Transit:** Google Maps / Apple Maps
 - **Weather:** Apple Weather
 - **Health:** Apple Health
 - **Smart Home:** SwitchBot
